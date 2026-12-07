@@ -1,0 +1,5 @@
+preset: frugal
+
+prConformance:
+  authors:
+    - harlan-zw
